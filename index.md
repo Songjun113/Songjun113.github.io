@@ -8,6 +8,7 @@
     <p style="margin: 4px 0;"><i>ORCID: https://orcid.org/0009-0006-4632-263X</i></p>
     <p style="margin: 4px 0;"><i>Research interest: Brain-Computer Interface, Artificial Intelligence, Neurorehabilitation, Mixed Reality</i></p>
     <p style="margin: 4px 0;"><i>Advisors: Prof. Tao Liu, Prof. Xiaoyu Liu</i></p>
+    <p><a href="/index-cn.html">Chinese Version</a></p>
   </div>
   <div style="flex: 1; text-align: right;">  <!-- 25%宽度 -->
     <img src="/me.png" style="width: 200px; border-radius: 8px;">
