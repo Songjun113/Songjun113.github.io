@@ -1,0 +1,66 @@
+:root{--ink:#162e39;--muted:#50616a;--accent:#00695e;--line:#dce5e3;--serif:Georgia,"Songti SC","SimSun",serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:22px}
+body{margin:auto;max-width:1176px;padding:0 48px;color:var(--ink);background:#fff;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+a,summary{color:var(--accent);text-decoration:none;cursor:pointer}
+a:hover,summary:hover{text-decoration:underline;text-underline-offset:4px}
+header,nav,footer{display:flex;align-items:center;gap:30px}
+header,footer{padding:21px 0;font-size:14px;border-bottom:1px solid var(--line)}
+.brand{margin-right:auto;color:var(--ink);font:bold 24px var(--serif)}
+.brand span{color:#d55b38}
+nav a,h3 a{color:inherit}
+.switch{border-left:1px solid var(--line);padding-left:24px;font-weight:600}
+main{display:grid;grid-template-columns:232px minmax(0,1fr);gap:64px;padding:52px 0}
+aside{font-size:15px;align-self:start}
+@media(min-width:951px) and (min-height:760px){aside{position:sticky;top:28px}}
+.portrait{background:#f1f5f3;border-radius:50%;display:block}
+h1,h2,h3,p{margin:0}
+h1{font: bold 36px/1.2 var(--serif);margin:20px 0 2px}
+.other{font:20px var(--serif);color:var(--muted)}
+aside p{margin:18px 0}
+.history{border-top:1px solid var(--line);margin-top:26px;padding-top:20px;font-size:14px}
+.history p{margin:10px 0 18px}
+.links{line-height:2}
+.kicker,.venue{color:var(--accent);font-weight:650;font-size:13px}
+.kicker{text-transform:uppercase;letter-spacing:.11em}
+h2{font: bold 28px/1.22 var(--serif)}
+.intro h2{font-size:clamp(31px,3.2vw,43px);margin:10px 0 14px;letter-spacing:-.02em;text-wrap:balance}
+:lang(zh-CN) .intro h2{font-size:clamp(27px,3vw,38px)}
+.intro p{font-size:17px;color:var(--muted);max-width:70ch}
+.feature,.demo{display:grid;grid-template-columns:40% 1fr;align-items:center;gap:24px}
+.feature{background:#f1f6f4;padding:24px;margin-top:28px;border-radius:12px;font-size:14px}
+.feature p{margin:8px 0;color:#405459}
+.feature img,.demo img{width:100%;display:block}
+.feature h3{margin-top:6px;font-size:20px}
+.feature a{font-weight:600}
+section{margin-top:42px}
+section h2{padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.paper,.row,.demo{padding:18px 0;border-bottom:1px solid var(--line)}
+h3{font-size:18px;line-height:1.4;font-weight:650;margin:4px 0 6px}
+.authors,small,footer{font-size:14px;color:var(--muted)}
+strong{color:var(--ink);border-bottom:1px solid var(--accent)}
+small{display:block;margin-top:4px}
+small:empty{display:none}
+.row{display:grid;grid-template-columns:84px 1fr;gap:10px;padding:14px 0}
+.row span{font-size:14px;color:var(--accent);font-variant-numeric:tabular-nums}
+summary{font-weight:600;padding:16px 0}
+footer{justify-content:space-between;border-top:1px solid var(--line);border-bottom:none}
+@media(max-width:950px){
+body{padding:0 26px}main{grid-template-columns:200px minmax(0,1fr);gap:32px}.feature{grid-template-columns:1fr}.feature img{max-width:310px;margin:auto}nav,header{gap:16px}}
+@media(max-width:760px){
+body{padding:0 20px}header{flex-wrap:wrap;padding:16px 0}nav{order:3;width:100%;justify-content:space-between;font-size:13px;gap:8px;flex-wrap:wrap}
+main{display:flex;flex-direction:column;padding:26px 0;gap:24px}
+aside{width:100%}.portrait{float:right;width:88px;height:88px}h1{margin:0;font-size:31px}
+aside p{margin:10px 0}.links br{display:none}.links a:first-child{margin-right:18px}.links{font-size:14px}
+.history{margin:0;padding-top:22px;order:2;width:100%}
+.feature{padding:18px;gap:15px;margin-top:20px}.intro p{font-size:16px}
+section{margin-top:32px}h2{font-size:24px}.row{grid-template-columns:1fr;gap:2px}
+.demo{grid-template-columns:1fr;gap:10px}.content{min-width:0}h3{font-size:17px}}
+@media print{header,footer,summary{display:none}body{padding:0}main{display:block}aside{position:static}.paper,.row,.feature{break-inside:avoid}}
+@media(max-width:760px){
+aside{display:contents}.identity{width:100%}.content{width:100%;overflow-wrap:anywhere}
+.intro h2{font-size:clamp(24px,7vw,30px)}
+.history{padding-top:18px}
+}
+@media(max-width:365px){nav{display:grid;grid-template-columns:1fr 1fr}.links br{display:block}}
+@media(max-width:760px){html[lang="zh-CN"] .intro h2{text-wrap:wrap;word-break:keep-all;font-size:clamp(21px,6vw,27px)}}
