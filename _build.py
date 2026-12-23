@@ -77,8 +77,8 @@ def build(cn):
 <aside><div class="identity">
 <img class="portrait" src="me.png" width="128" height="128" alt="{t('猫咪头像','Cat avatar')}">
 <h1>{name}</h1><div class="other">{t('Songjun Du','杜松骏')}</div>
-<p>{t('浙江大学 · 生物医学工程','Biomedical Engineering<br>Zhejiang University')}</p>
-<div class="links"><a href="mailto:dsjzzn@buaa.edu.com">dsjzzn@buaa.edu.com</a><br><a href="https://orcid.org/0009-0006-4632-263X">ORCID ↗</a>　<a href="https://github.com/Songjun113">GitHub ↗</a></div>
+<p>{t('浙江大学 · 生物医学工程','Zhejiang University<br>Biomedical Engineering')}<br>{t('导师：','Advisor: ')}<a href="https://person.zju.edu.cn/HaitengJiang">{t('江海腾','Haiteng Jiang')}</a></p>
+<div class="links"><a href="mailto:dsjzzn@zju.edu.cn">dsjzzn@zju.edu.cn</a><br><a href="https://orcid.org/0009-0006-4632-263X">ORCID ↗</a>　<a href="https://github.com/Songjun113">GitHub ↗</a></div>
 </div><div class="history"><b>{t('教育与经历','Background')}</b>
 <p>{t('北京航空航天大学<br>生物医学工程学士','B.Eng. in Biomedical Engineering<br>Beihang University')}<small>2022 – 2026</small></p>
 <p>{t('联影集团 DTL 实验室<br>大模型研发实习','Large Language Model R&D Intern<br>DTL Lab, United Imaging')}<small>2025.06 – 2025.08</small></p></div>
